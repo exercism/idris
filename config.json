@@ -13,7 +13,7 @@
   "online_editor": {
     "indent_style": "space",
     "indent_size": 4,
-    "highlightjs_language": "haskell"
+    "highlightjs_language": "idris"
   },
   "test_runner": {
     "average_run_time": 4
